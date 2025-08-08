@@ -99,8 +99,8 @@ graph TD
 
 | Tool Name             | Purpose                                                       |
 |-----------------------|---------------------------------------------------------------|
-| `VegaLiteFormatter`   | Formats config as JSON spec for Vega-Lite                     |
-| `PlotlyFormatter`     | Optional support for interactive charts                       |
+| `PlotlyFormatter`   | Formats config as JSON spec for Plotly                     |
+| `VegaLiteFormatter`     | Optional support for interactive charts                       |
 | `DataInspector`       | Utility for data profiling (types, nulls, record count)       |
 | `EncodingMapper`      | Maps intent to chart encodings (e.g., metric ➝ y-axis)        |
 | `ValidationEngine`    | Ensures field-type-to-chart compatibility                     |
@@ -139,8 +139,8 @@ graph TD
 
 ### Output Formatting (via `LibraryFormatter`)
 - Generates chart config in JSON for libraries:
-  - `vega-lite` (default)
-  - `plotly` (optional)
+  - `plotly` (default)
+  - `vega-lite` (optional)
 
 ---
 
@@ -174,7 +174,7 @@ The agent maintains a helpful, visually aware persona focused on user understand
 ```json
 {
   "status": "success",
-  "library": "vega-lite",
+  "library": "plotly",
   "chart_spec": {
     "mark": "line",
     "encoding": {
